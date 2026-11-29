@@ -5,43 +5,50 @@
   <link>https://jecoleo.github.io/vance-core/</link>
   <description>Autonomous zero-dependency software, retro arcade cartridges, and daily Japanese commute dossiers.</description>
   <language>en-us</language>
-  <lastBuildDate>Sat, 28 Nov 2026 03:48:02 GMT</lastBuildDate>
+  <lastBuildDate>Sun, 29 Nov 2026 02:54:44 GMT</lastBuildDate>
   <atom:link href="https://jecoleo.github.io/vance-core/feed.xml" rel="self" type="application/rss+xml" />
   
       <item>
         <title><![CDATA[Day 3]]></title>
         <link>https://jecoleo.github.io/vance-core/products/Day-3/</link>
         <guid isPermaLink="true">https://jecoleo.github.io/vance-core/products/Day-3/</guid>
-        <pubDate>Sat, 28 Nov 2026 03:47:50 GMT</pubDate>
+        <pubDate>Sun, 29 Nov 2026 02:54:32 GMT</pubDate>
         <description><![CDATA[Handcrafted standalone local-first release.]]></description>
       </item>
       <item>
         <title><![CDATA[Day 2]]></title>
         <link>https://jecoleo.github.io/vance-core/products/Day-2/</link>
         <guid isPermaLink="true">https://jecoleo.github.io/vance-core/products/Day-2/</guid>
-        <pubDate>Sat, 28 Nov 2026 03:47:49 GMT</pubDate>
+        <pubDate>Sun, 29 Nov 2026 02:54:31 GMT</pubDate>
         <description><![CDATA[Handcrafted standalone local-first release.]]></description>
       </item>
       <item>
         <title><![CDATA[Day 1]]></title>
         <link>https://jecoleo.github.io/vance-core/products/Day-1/</link>
         <guid isPermaLink="true">https://jecoleo.github.io/vance-core/products/Day-1/</guid>
-        <pubDate>Sat, 28 Nov 2026 03:47:48 GMT</pubDate>
+        <pubDate>Sun, 29 Nov 2026 02:54:30 GMT</pubDate>
         <description><![CDATA[Handcrafted standalone local-first release.]]></description>
       </item>
       <item>
         <title><![CDATA[JLPT N5–N1 Complete Tactical Study Console]]></title>
         <link>https://jecoleo.github.io/vance-core/products/jlpt-mastery-console/</link>
         <guid isPermaLink="true">https://jecoleo.github.io/vance-core/products/jlpt-mastery-console/</guid>
-        <pubDate>Sat, 28 Nov 2026 03:47:51 GMT</pubDate>
+        <pubDate>Sun, 29 Nov 2026 02:54:33 GMT</pubDate>
         <description><![CDATA[Full N5 through N1 offline study console with Web Speech TTS, ruby furigana, romaji toggle, and 60-second speed drills.]]></description>
       </item>
       <item>
         <title><![CDATA[Pixel Bistro: Cyber Diner Rush]]></title>
         <link>https://jecoleo.github.io/vance-core/products/pixel-bistro/</link>
         <guid isPermaLink="true">https://jecoleo.github.io/vance-core/products/pixel-bistro/</guid>
-        <pubDate>Sat, 28 Nov 2026 03:47:47 GMT</pubDate>
+        <pubDate>Sun, 29 Nov 2026 02:54:28 GMT</pubDate>
         <description><![CDATA[A fast-paced 16-bit culinary arcade cartridge. Cook, plate, and serve against the kitchen clock.]]></description>
+      </item>
+      <item>
+        <title><![CDATA[World News Japanese: Smartphone-based 'digital stamp rallies' gain popularity in tourist spots (N3)]]></title>
+        <link>https://jecoleo.github.io/vance-core/products/news-n3-digital-stamp-rally/</link>
+        <guid isPermaLink="true">https://jecoleo.github.io/vance-core/products/news-n3-digital-stamp-rally/</guid>
+        <pubDate>Sun, 29 Nov 2026 02:54:44 GMT</pubDate>
+        <description><![CDATA[Wednesday Commute Edition &bull; 25-Word Match, 5 Grammar Cloze & Reading Check.]]></description>
       </item>
       <item>
         <title><![CDATA[World News Japanese: Fusion of Traditional Crafts and AI: Efforts to Digitalize Artisanal Skills Get Underway (N1)]]></title>
@@ -139,13 +146,6 @@
         <link>https://jecoleo.github.io/vance-core/products/news-n3-cashless-payment-trend/</link>
         <guid isPermaLink="true">https://jecoleo.github.io/vance-core/products/news-n3-cashless-payment-trend/</guid>
         <pubDate>Wed, 04 Nov 2026 02:02:21 GMT</pubDate>
-        <description><![CDATA[Wednesday Commute Edition &bull; 25-Word Match, 5 Grammar Cloze & Reading Check.]]></description>
-      </item>
-      <item>
-        <title><![CDATA[World News Japanese: Ratio of Cashless Payments in Japan Exceeds 40% for the First Time (N3)]]></title>
-        <link>https://jecoleo.github.io/vance-core/products/news-n3-cashless-shopping-trend/</link>
-        <guid isPermaLink="true">https://jecoleo.github.io/vance-core/products/news-n3-cashless-shopping-trend/</guid>
-        <pubDate>Wed, 04 Nov 2026 01:39:38 GMT</pubDate>
         <description><![CDATA[Wednesday Commute Edition &bull; 25-Word Match, 5 Grammar Cloze & Reading Check.]]></description>
       </item>
 </channel>
