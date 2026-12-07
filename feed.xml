@@ -5,43 +5,50 @@
   <link>https://jecoleo.github.io/vance-core/</link>
   <description>Autonomous zero-dependency software, retro arcade cartridges, and daily Japanese commute dossiers.</description>
   <language>en-us</language>
-  <lastBuildDate>Sun, 06 Dec 2026 03:05:50 GMT</lastBuildDate>
+  <lastBuildDate>Mon, 07 Dec 2026 03:09:54 GMT</lastBuildDate>
   <atom:link href="https://jecoleo.github.io/vance-core/feed.xml" rel="self" type="application/rss+xml" />
   
       <item>
         <title><![CDATA[Day 3]]></title>
         <link>https://jecoleo.github.io/vance-core/products/Day-3/</link>
         <guid isPermaLink="true">https://jecoleo.github.io/vance-core/products/Day-3/</guid>
-        <pubDate>Sun, 06 Dec 2026 03:05:39 GMT</pubDate>
+        <pubDate>Mon, 07 Dec 2026 03:09:43 GMT</pubDate>
         <description><![CDATA[Handcrafted standalone local-first release.]]></description>
       </item>
       <item>
         <title><![CDATA[Day 2]]></title>
         <link>https://jecoleo.github.io/vance-core/products/Day-2/</link>
         <guid isPermaLink="true">https://jecoleo.github.io/vance-core/products/Day-2/</guid>
-        <pubDate>Sun, 06 Dec 2026 03:05:38 GMT</pubDate>
+        <pubDate>Mon, 07 Dec 2026 03:09:42 GMT</pubDate>
         <description><![CDATA[Handcrafted standalone local-first release.]]></description>
       </item>
       <item>
         <title><![CDATA[Day 1]]></title>
         <link>https://jecoleo.github.io/vance-core/products/Day-1/</link>
         <guid isPermaLink="true">https://jecoleo.github.io/vance-core/products/Day-1/</guid>
-        <pubDate>Sun, 06 Dec 2026 03:05:37 GMT</pubDate>
+        <pubDate>Mon, 07 Dec 2026 03:09:42 GMT</pubDate>
         <description><![CDATA[Handcrafted standalone local-first release.]]></description>
       </item>
       <item>
         <title><![CDATA[JLPT N5–N1 Complete Tactical Study Console]]></title>
         <link>https://jecoleo.github.io/vance-core/products/jlpt-mastery-console/</link>
         <guid isPermaLink="true">https://jecoleo.github.io/vance-core/products/jlpt-mastery-console/</guid>
-        <pubDate>Sun, 06 Dec 2026 03:05:40 GMT</pubDate>
+        <pubDate>Mon, 07 Dec 2026 03:09:44 GMT</pubDate>
         <description><![CDATA[Full N5 through N1 offline study console with Web Speech TTS, ruby furigana, romaji toggle, and 60-second speed drills.]]></description>
       </item>
       <item>
         <title><![CDATA[Pixel Bistro: Cyber Diner Rush]]></title>
         <link>https://jecoleo.github.io/vance-core/products/pixel-bistro/</link>
         <guid isPermaLink="true">https://jecoleo.github.io/vance-core/products/pixel-bistro/</guid>
-        <pubDate>Sun, 06 Dec 2026 03:05:36 GMT</pubDate>
+        <pubDate>Mon, 07 Dec 2026 03:09:41 GMT</pubDate>
         <description><![CDATA[A fast-paced 16-bit culinary arcade cartridge. Cook, plate, and serve against the kitchen clock.]]></description>
+      </item>
+      <item>
+        <title><![CDATA[World News Japanese: The number of people shopping with smartphones is increasing (N5)]]></title>
+        <link>https://jecoleo.github.io/vance-core/products/news-n5-smartphone-payment/</link>
+        <guid isPermaLink="true">https://jecoleo.github.io/vance-core/products/news-n5-smartphone-payment/</guid>
+        <pubDate>Mon, 07 Dec 2026 03:09:54 GMT</pubDate>
+        <description><![CDATA[Monday Commute Edition &bull; 25-Word Match, 5 Grammar Cloze & Reading Check.]]></description>
       </item>
       <item>
         <title><![CDATA[World News Japanese: A cafe where robots work has opened in Tokyo (N5)]]></title>
@@ -140,13 +147,6 @@
         <guid isPermaLink="true">https://jecoleo.github.io/vance-core/products/news-n1-digital-nomad-visa/</guid>
         <pubDate>Fri, 06 Nov 2026 02:06:59 GMT</pubDate>
         <description><![CDATA[Friday Commute Edition &bull; 25-Word Match, 5 Grammar Cloze & Reading Check.]]></description>
-      </item>
-      <item>
-        <title><![CDATA[World News Japanese: Japanese Office Culture Changing with the Establishment of Remote Work (N2)]]></title>
-        <link>https://jecoleo.github.io/vance-core/products/news-n2-remote-work-culture/</link>
-        <guid isPermaLink="true">https://jecoleo.github.io/vance-core/products/news-n2-remote-work-culture/</guid>
-        <pubDate>Thu, 05 Nov 2026 03:28:50 GMT</pubDate>
-        <description><![CDATA[Thursday Commute Edition &bull; 25-Word Match, 5 Grammar Cloze & Reading Check.]]></description>
       </item>
 </channel>
 </rss>

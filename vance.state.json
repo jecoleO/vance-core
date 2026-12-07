@@ -21,7 +21,7 @@
       "tier_1_survival": 30,
       "tier_2_ultra": 150
     },
-    "last_synced": "2026-12-06",
+    "last_synced": "2026-12-07",
     "lifetime_pass_url": "https://buy.stripe.com/7sYcN61GQ24N7TK6YN0Ny0f",
     "lifetime_price_id": "price_1UXeysLAgkJy5FcEmGzIhj1M",
     "lifetime_product_id": "prod_VYmXLA015b3x9r"
@@ -86,9 +86,9 @@
       "tagline": "Handcrafted standalone local-first release.",
       "price_cents": 200,
       "web_url": "../products/Day-3/",
-      "checkout_url": "https://buy.stripe.com/4gM4gAclu38R0ri1Et0Ny3v",
+      "checkout_url": "https://buy.stripe.com/7sY14ofxGgZHei82Ix0Ny3A",
       "stripe_product_id": "prod_VZhGtrgBerrFg6",
-      "deployed_at": "2026-12-06T03:05:39.396Z"
+      "deployed_at": "2026-12-07T03:09:43.721Z"
     },
     {
       "slug": "Day-2",
@@ -97,9 +97,9 @@
       "tagline": "Handcrafted standalone local-first release.",
       "price_cents": 200,
       "web_url": "../products/Day-2/",
-      "checkout_url": "https://buy.stripe.com/4gM28sfxG7p76PGfvj0Ny3u",
+      "checkout_url": "https://buy.stripe.com/5kQ7sM3OYdNvb5Wbf30Ny3z",
       "stripe_product_id": "prod_VZK1ryTXKjLRWZ",
-      "deployed_at": "2026-12-06T03:05:38.356Z"
+      "deployed_at": "2026-12-07T03:09:42.804Z"
     },
     {
       "slug": "Day-1",
@@ -108,9 +108,9 @@
       "tagline": "Handcrafted standalone local-first release.",
       "price_cents": 200,
       "web_url": "../products/Day-1/",
-      "checkout_url": "https://buy.stripe.com/8x28wQ2KUcJrde43MB0Ny3t",
+      "checkout_url": "https://buy.stripe.com/eVq7sM1GQ6l37TK2Ix0Ny3y",
       "stripe_product_id": "prod_VZJyJ5DZsB0mr6",
-      "deployed_at": "2026-12-06T03:05:37.328Z"
+      "deployed_at": "2026-12-07T03:09:42.041Z"
     },
     {
       "slug": "jlpt-mastery-console",
@@ -119,9 +119,9 @@
       "tagline": "Full N5 through N1 offline study console with Web Speech TTS, ruby furigana, romaji toggle, and 60-second speed drills.",
       "price_cents": 800,
       "web_url": "../products/jlpt-mastery-console/",
-      "checkout_url": "https://buy.stripe.com/28E8wQetCdNv1vmerf0Ny3w",
+      "checkout_url": "https://buy.stripe.com/28E28setC4cVa1Sgzn0Ny3B",
       "stripe_product_id": "prod_VY4vYcVBFLxm1C",
-      "deployed_at": "2026-12-06T03:05:40.422Z"
+      "deployed_at": "2026-12-07T03:09:44.476Z"
     },
     {
       "slug": "pixel-bistro",
@@ -130,12 +130,13 @@
       "tagline": "A fast-paced 16-bit culinary arcade cartridge. Cook, plate, and serve against the kitchen clock.",
       "price_cents": 300,
       "web_url": "../products/pixel-bistro/",
-      "checkout_url": "https://buy.stripe.com/dRmeVefxGfVD5LC3MB0Ny3s",
+      "checkout_url": "https://buy.stripe.com/fZueVe0CM9xfei81Et0Ny3x",
       "stripe_product_id": "prod_VYhfWypZhn8l5T",
-      "deployed_at": "2026-12-06T03:05:36.327Z"
+      "deployed_at": "2026-12-07T03:09:41.224Z"
     }
   ],
   "execution_log": [
+    "2026-12-07: Deployed World News Japanese: The number of people shopping with smartphones is increasing (N5)",
     "2026-11-30: Deployed World News Japanese: A cafe where robots work has opened in Tokyo (N5)",
     "2026-11-29: Deployed World News Japanese: Smartphone-based 'digital stamp rallies' gain popularity in tourist spots (N3)",
     "2026-11-27: Deployed World News Japanese: Fusion of Traditional Crafts and AI: Efforts to Digitalize Artisanal Skills Get Underway (N1)",
@@ -174,6 +175,20 @@
     "2026-11-01: Staging ingest established for utilities and Substack creative arcade experiments."
   ],
   "autonomous_lab_assets": [
+    {
+      "slug": "news-n5-smartphone-payment",
+      "pod": "news",
+      "type": "news_dossier",
+      "level": "N5",
+      "name": "World News Japanese: The number of people shopping with smartphones is increasing (N5)",
+      "tagline": "Monday Commute Edition &bull; 25-Word Match, 5 Grammar Cloze & Reading Check.",
+      "price_cents": 200,
+      "revenue_cents": 0,
+      "web_url": "../products/news-n5-smartphone-payment/",
+      "checkout_url": "https://buy.stripe.com/3cIaEYdpycJr5LC3MB0Ny3C",
+      "stripe_product_id": "prod_VlP7rA0FUqQOjB",
+      "invented_at": "2026-12-07T03:09:54.182Z"
+    },
     {
       "slug": "news-n5-robot-cafe",
       "pod": "news",
