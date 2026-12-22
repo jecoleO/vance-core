@@ -21,7 +21,7 @@
       "tier_1_survival": 30,
       "tier_2_ultra": 150
     },
-    "last_synced": "2026-12-21",
+    "last_synced": "2026-12-22",
     "lifetime_pass_url": "https://buy.stripe.com/7sYcN61GQ24N7TK6YN0Ny0f",
     "lifetime_price_id": "price_1UXeysLAgkJy5FcEmGzIhj1M",
     "lifetime_product_id": "prod_VYmXLA015b3x9r"
@@ -86,9 +86,9 @@
       "tagline": "Handcrafted standalone local-first release.",
       "price_cents": 200,
       "web_url": "../products/Day-3/",
-      "checkout_url": "https://buy.stripe.com/eVqfZiclubFnde4bf30Nz0B",
+      "checkout_url": "https://buy.stripe.com/dRm6oIfxG7p76PGdnb0Nz0G",
       "stripe_product_id": "prod_VZhGtrgBerrFg6",
-      "deployed_at": "2026-12-21T01:00:07.751Z"
+      "deployed_at": "2026-12-22T03:09:27.011Z"
     },
     {
       "slug": "Day-2",
@@ -97,9 +97,9 @@
       "tagline": "Handcrafted standalone local-first release.",
       "price_cents": 200,
       "web_url": "../products/Day-2/",
-      "checkout_url": "https://buy.stripe.com/3cI4gAdpy8tb7TK5UJ0Nz0A",
+      "checkout_url": "https://buy.stripe.com/aFa5kEgBK10Jfmcfvj0Nz0F",
       "stripe_product_id": "prod_VZK1ryTXKjLRWZ",
-      "deployed_at": "2026-12-21T01:00:06.911Z"
+      "deployed_at": "2026-12-22T03:09:26.293Z"
     },
     {
       "slug": "Day-1",
@@ -108,9 +108,9 @@
       "tagline": "Handcrafted standalone local-first release.",
       "price_cents": 200,
       "web_url": "../products/Day-1/",
-      "checkout_url": "https://buy.stripe.com/6oUfZi85e9xf7TKcj70Nz0z",
+      "checkout_url": "https://buy.stripe.com/4gM8wQ71a4cV0ri1Et0Nz0E",
       "stripe_product_id": "prod_VZJyJ5DZsB0mr6",
-      "deployed_at": "2026-12-21T01:00:05.955Z"
+      "deployed_at": "2026-12-22T03:09:25.516Z"
     },
     {
       "slug": "jlpt-mastery-console",
@@ -119,9 +119,9 @@
       "tagline": "Full N5 through N1 offline study console with Web Speech TTS, ruby furigana, romaji toggle, and 60-second speed drills.",
       "price_cents": 800,
       "web_url": "../products/jlpt-mastery-console/",
-      "checkout_url": "https://buy.stripe.com/cNifZi4T29xf3DuaaZ0Nz0C",
+      "checkout_url": "https://buy.stripe.com/fZufZigBKdNv3Dudnb0Nz0H",
       "stripe_product_id": "prod_VY4vYcVBFLxm1C",
-      "deployed_at": "2026-12-21T01:00:08.566Z"
+      "deployed_at": "2026-12-22T03:09:27.810Z"
     },
     {
       "slug": "pixel-bistro",
@@ -130,9 +130,9 @@
       "tagline": "A fast-paced 16-bit culinary arcade cartridge. Cook, plate, and serve against the kitchen clock.",
       "price_cents": 300,
       "web_url": "../products/pixel-bistro/",
-      "checkout_url": "https://buy.stripe.com/28E28s4T29xfde43MB0Nz0y",
+      "checkout_url": "https://buy.stripe.com/00w14ofxGcJrb5W0Ap0Nz0D",
       "stripe_product_id": "prod_VYhfWypZhn8l5T",
-      "deployed_at": "2026-12-21T01:00:05.117Z"
+      "deployed_at": "2026-12-22T03:09:24.769Z"
     }
   ],
   "execution_log": [
